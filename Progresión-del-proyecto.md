@@ -1,3 +1,9 @@
+# ¿Qué se encuentra en esta wiki?
+En esta wiki se encontrará como ha ido evolucionando el proyecto, desde la iteración 0 en la que se realiza la planificación del mismo hasta la integración, explicando los pasos seguidos por los empleados, reuniones, toma de decisiones, resumenes de los documentos generados y enlaces a los propios documentos.
+
+Por otro lado, cabe destacar que cada una de las iteraciones del proyecto se tratarán de forma independiente en páginas independientes, para tenerlo todo mejor organizado.
+
+A modo de conclusión, lo que pretende reflejar es el esfuerzo en la realización del proyecto.
 # Planificación
 La planificación del proyecto comenzó el día 24/10, con una reunión realizada por todos los integrantes del grupo de trabajo. En ella abordamos el enunciado del proyecto y redactamos un primer documento de planificación formalizado. A modo de resumen, en este documento se abordan los requisitos funcionales del sistema, el mapeo a casos de uso, asociación de los caso de uso a iteraciones, reparto de las iteraciones a los empleados, estimación de las horas que conllevará el proyecto, establecimiento de un calendario en base a esas horas, costes estimados del mismo y finalmente fecha en la que se realizarían los commits. El documento en el que se encuentra toda la información detallada lo puedes encontrar en el siguiente enlace: https://drive.google.com/file/d/1YFDdnWqh1NdPDJDMA2x01nKICWvOVxgU/view?usp=sharing
 
