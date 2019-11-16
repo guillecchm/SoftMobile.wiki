@@ -42,7 +42,14 @@ El cómputo de horas para la fase de diseño ha sido de 5 horas.
 
 Proyecto en Visual Paradigm: https://drive.google.com/file/d/1mLw3oqnko3fnWDBY7rreSENMWtExJ9-6/view?usp=sharing
 
-Horas computadas: 4
+# Implementación
+`Julio Alberto Burgos Roma`
+
+La fase de implementación comenzó el día 05/11/2019 y finalizó el día 06/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+
+El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace:
+
+El cómputo de horas para la fase de implementación ha sido de 10 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
