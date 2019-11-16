@@ -27,7 +27,7 @@ El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó el día 05/11/2019 y finalizó el día 06/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Como esta iteración (y todas las demás) se construyen sobre la iteración anterior, este diagrama crece conforme se suceden las iteraciones, y no se disponen en diagramas independientes. La razón se debe a que se utilizan los mismos paquetes.
 * Se ha decidido no incluir por ahora una clase que almacene información acerca de los clientes. La información de los mismos se almacena en las reservas que realiza el jefe de taller. La información almacenada es el nombre y el DNI.
 * En el diseño dinámico, cuando no se puede realizar una operación sobre la base de datos centralizada, se lanza una excepción que es tratada por la clase interfaz, y por lo tanto no se generan mensajes de respuesta desde el agente hacia la interfaz.
