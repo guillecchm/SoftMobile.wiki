@@ -16,7 +16,7 @@ El cómputo de horas para la fase de requisitos ha sido de 2h.
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de análisis comenzó y finalizó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó y finalizó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Se ha decidido no incluir una entidad cliente por ahora. Se entiende que el registro de un cliente se realiza guardando nombre y DNI sobre la entrada de la reserva, y no guardaremos información sobre el mismo en la base de datos de la organización.
 * En los diagramas de comunicación del cdu3 se ha decidido que la clase GestorReservas se comunique con las clases GestorMecanicos y GestorBoxes, con el objetivo futuro de tener el código más ordenado y que cada gestor se encargue de operar con las entidades correspondientes.
 
