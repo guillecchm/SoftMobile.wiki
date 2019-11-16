@@ -44,7 +44,7 @@ La fase de análisis comenzó el día 06/11/2019 y finalizó el día 07/11/2019.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace:
 
-El cómputo de horas para la fase de diseño ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 15 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
