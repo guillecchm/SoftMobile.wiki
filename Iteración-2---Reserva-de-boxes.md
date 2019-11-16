@@ -1,0 +1,31 @@
+# Disclaimer
+En este apartado se encontrarán los artefactos software generados en la iteración 2. No se explica el contenido de los diagramas, puesto que se incluyen enlaces a lo largo de la misma entrada donde se podrá ver de forma detallada el contenido, pero si que se explican las diferentes soluciones planteadas en cada fase por el equipo de trabajo. Finalmente, al final de esta entrada se incluye tanto el archivo vpp del proyecto como la documentación generada por el propio Visual Paradigm.
+
+# Requisitos
+`Joel Bautista-Cerro Núñez`
+
+La fase de requisitos comenzó y finalizó el día 04/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1TK3kiVn-q6rzeWXf2aSfGO48W1Qtp_kg/view?usp=sharing
+
+Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el diagrama de casos de uso. Las decisiones tomadas son las siguientes:
+* El cómputo de tiempo de transición entre estados de un box se deja para la iteración 6 en el que se trata las estadísticas. Esto supone que todas los requisitos funcionales y no funcionales relacionados con ello no se incluirán en el diagrama de requisitos de esta iteración.
+* El requisito funcional Cancelar reserva box no aparece relacionado con ningún caso de uso del diagrama de casos de uso, esto es porque el sistema lo realiza automáticamente y no requiere la intervención del usuario.
+
+El cómputo de horas para la fase de requisitos ha sido de 2h.
+
+
+# Análisis
+`Guillermo Carmelo Chacón Millán`
+
+La fase de análisis comenzó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+* Se ha decidido no incluir una entidad cliente por ahora. Se entiende que el registro de un cliente se realiza guardando nombre y DNI sobre la entrada de la reserva, y no guardaremos información sobre el mismo en la base de datos de la organización.
+* En los diagramas de comunicación del cdu3 se ha decidido que la clase GestorReservas se comunique con las clases GestorMecanicos y GestorBoxes, con el objetivo futuro de tener el código más ordenado y que cada gestor se encargue de operar con las entidades correspondientes.
+
+El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
+
+# Diseño
+`Antonio Felipe Rojo`
+
+
+# Implementación
+
+# Documento y documentación Visual Paradigm
