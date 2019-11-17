@@ -10,6 +10,8 @@ Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el di
 * El cómputo de tiempo de transición entre estados de un box se deja para la iteración 6 en el que se trata las estadísticas. Esto supone que todas los requisitos funcionales y no funcionales relacionados con ello no se incluirán en el diagrama de requisitos de esta iteración.
 * El requisito funcional Cancelar reserva box no aparece relacionado con ningún caso de uso del diagrama de casos de uso, esto es porque el sistema lo realiza automáticamente y no requiere la intervención del usuario.
 
+El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: 
+
 El cómputo de horas para la fase de requisitos ha sido de 2h.
 
 
@@ -20,7 +22,7 @@ La fase de diseño comenzó y finalizó el día 04/11/2019. Esta fase se apoya s
 * Se ha decidido no incluir una entidad cliente por ahora. Se entiende que el registro de un cliente se realiza guardando nombre y DNI sobre la entrada de la reserva, y no guardaremos información sobre el mismo en la base de datos de la organización.
 * En los diagramas de comunicación del cdu3 se ha decidido que la clase GestorReservas se comunique con las clases GestorMecanicos y GestorBoxes, con el objetivo futuro de tener el código más ordenado y que cada gestor se encargue de operar con las entidades correspondientes.
 
-El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace:
+El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
 
 El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
 
