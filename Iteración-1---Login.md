@@ -26,7 +26,7 @@ La fase de análisis comenzó y finalizó el día 04/11/2019. Esta fase se apoya
 * Por ahora los clientes no se almacenan en el sistema. Por lo tanto, los datos de los mismos (DNI y nombre) se almacenarán en una Reserva.
 
 
-El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1UV1GaGK7zmE-rZojWIRttp-tGHNRbOHh/view?usp=sharing
+El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
 
 El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
 
