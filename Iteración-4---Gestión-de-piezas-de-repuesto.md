@@ -1,10 +1,13 @@
 # Disclaimer
 En este apartado se encontrarán los artefactos software generados en la iteración 4. No se explica el contenido de los diagramas, puesto que se incluyen enlaces a lo largo de la misma entrada donde se podrá ver de forma detallada el contenido, pero si que se explican las diferentes soluciones planteadas en cada fase por el equipo de trabajo. También se añade el documento de gestión que justifica la realización de cada artefacto, así como el cómputo de horas que describe el tiempo real empleado para el cálculo de los costes reales. Finalmente, al final de esta entrada se incluye tanto el archivo vpp del proyecto como la documentación generada por el propio Visual Paradigm.
 
+# Mejoras con respecto a la iteración anterior
+* Se ha elaborado un documento de gestión de la implementación, con el objetivo de mantener una uniformidad en los códigos que se generan a lo largo del proceso de desarrollo y evitar confrontamientos. El documento puede consultarse en el apartado implementación de esta entrada.
+
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
-La fase de requisitos comenzó y finalizó el día 04/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/16_I7E5Vc3-vFT_EukcgpQIZ-D9K4Zyup/view?usp=sharing
+La fase de requisitos comenzó el día 04/11/2019 y finalizó el día 05/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/16_I7E5Vc3-vFT_EukcgpQIZ-D9K4Zyup/view?usp=sharing
 
 Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el diagrama de casos de uso. Las decisiones tomadas son las siguientes:
 
@@ -14,14 +17,14 @@ Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el di
 * Con objetivo de mantener la consistencia en el sistema, se ha decidido dividir la actividad del pedido de piezas al almacén desde el box del mecánico en dos partes. En la primera se realizará una solicitud al almacén y este le responde acerca de la disponibilidad de las piezas. En esta parte, el sistema no considera esta cantidad de piezas para otro box que quiera realizar el pedido. En la segunda parte, el mecánico confirmará el listado de piezas, para evitar tener que llevar piezas al box por equivocación.
 * Un mecánico puede establecer en que box está trabajando en un momento determinado si trabaja para varios a la vez. Para evitar inconsistencias, antes de poder entrar a un box el mecánico debe seleccionarlo en su dispositivo para acceder a las funcionalidades relacionados con este.
 
-El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: https://drive.google.com/file/d/1Ans0neuYcf0xU1-bGv7gYRJhOqXqnZjF/view?usp=sharing
+El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: https://drive.google.com/file/d/1TK3kiVn-q6rzeWXf2aSfGO48W1Qtp_kg/view?usp=sharing
 
 El cómputo de horas para la fase de requisitos ha sido de 7h.
 
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó el día 05/11/2019 y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * El mecánico cuenta con una única interfaz a la hora de realizar sus operaciones. La justificación de esta decisión reside en mantener al mecánico lo menos ocupado posible buscando elementos en su dispositivo, para que pueda centrarse más en su trabajo real.
 
