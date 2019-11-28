@@ -33,15 +33,19 @@ El cómputo de horas para la fase de análisis ha sido de 6 horas.
 La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Se ha modificado la interfaz IU_JefeTaller, contando con un nuevo método que permite abrir la interfaz de IU_Estadisticas mencionada anteriormente.
+* GestorEstadisticas contendrá todos los métodos necesarios para obtener las medias. Esta clase se comunica directamente con el agente de la base de datos.
 
 https://drive.google.com/file/d/144mPRLd2xkO03B773EikU1-tpJM7DIo9/view?usp=sharing
 
-El cómputo de horas para la fase de diseño ha sido de 10 horas.
+El cómputo de horas para la fase de diseño ha sido de 8 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
 La fase de implementación comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+
+* Se han realizado diversas modificaciones en las clases para corregir errores del programa.
+* Se ha conseguido gestionar las dependencias entre diferentes módulos con Maven, comprendiendo la potencia de esta funcionalidad que te ofrece la herramienta.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K8thU19PTPz0SwN-fKegjnLxpGQgsEAi/view?usp=sharing
 
