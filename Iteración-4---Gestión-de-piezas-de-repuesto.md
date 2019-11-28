@@ -3,6 +3,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 
 # Mejoras con respecto a la iteración anterior
 * Se ha elaborado un documento de gestión de la implementación, con el objetivo de mantener una uniformidad en los códigos que se generan a lo largo del proceso de desarrollo y evitar confrontamientos. El documento puede consultarse en el apartado implementación de esta entrada.
+* 
 
 # Requisitos
 `Joel Bautista-Cerro Núñez`
@@ -50,9 +51,8 @@ El cómputo de horas para la fase de diseño ha sido de 10 horas.
 
 La fase de análisis comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. A diferencia de las iteraciones anteriores, tras la redacción del documento de gestión de configuración, se han tomado las siguientes decisiones sobre la implementación y el control de las versiones:
 * No se llevaba un control de las versiones de los módulos en Maven hasta esta iteración. Hemos comprendido la importancia de ello, y como se trata de un error de poco alcance para este proyecto se ha corregido en esta iteración.
-* No se estaba aplicando correctamente el proceso de implementación, por lo que se ha tenido que realizar una modificación de todas las clases contenidas en los módulos, a fin de mantener la relevancia que constituye el proceso para el desarrollo del proyecto.
 
-El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace:
+El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K8thU19PTPz0SwN-fKegjnLxpGQgsEAi/view?usp=sharing
 
 El cómputo de horas para la fase de implementación ha sido de 15 horas.
 
