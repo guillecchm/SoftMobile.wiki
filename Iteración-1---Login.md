@@ -25,6 +25,9 @@ El cómputo de horas para la fase de requisitos ha sido de 1,5h.
 La fase de análisis comenzó y finalizó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Por ahora los clientes no se almacenan en el sistema. Por lo tanto, los datos de los mismos (DNI y nombre) se almacenarán en una Reserva.
 
+El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace:
+https://drive.google.com/file/d/1K_DYIzcw15LO3oeQdBj-QlKScvQFIJGz/view?usp=sharing
+
 El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
 
 # Diseño
