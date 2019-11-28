@@ -1,6 +1,13 @@
 # Disclaimer
-
 `Guillermo Carmelo Chacón Millán - Coordinador`
+
+En lo que se refiere a la práctica, me ha resultado muy enriquecedor conocer de forma aproximada el funcionamiento de una "buena" empresa de desarrollo de software, además de ir cerrando conocimientos con conceptos que ya estudiamos en otras asignaturas de ingeniería del software, que por si solos no les veía demasiado sentido. De hecho, les veía tan poco sentido que personalmente era una profesión que no consideraba ni remotamente en mi futuro profesional, y tras ejecutar los conocimientos aprendidos me ha parecido incluso divertido, a pesar de que resulte agotador.
+
+También he aprendido a utilizar otras herramientas como GitHub, que me parece increíble que no se enseñe en la carrera de forma directa porque resulta realmente útil para trabajar con compañeros.
+
+En lo que respecta al resultado del proyecto soy consciente de muchas cosas que desde el principio se podrían haber realizado mejor, pero tampoco tenía el convencimiento de que hacerlo de tal forma diera unos resultados buenos y sólidos. Aun así, considero que estoy satisfecho con mi trabajo y con el de mis compañeros, y también considero que hemos hecho un buen trabajo que, aunque considere que la calificación no vaya a ser sobresaliente puesto que veo muchos fallos antes de entregarlo, si me voy con la satisfacción de haber aprendido (que aunque estemos en la universidad lo normal es aprender las cosas para un rato y con el menor interés posible).
+
+Si tuviera que darle una calificación a nuestra práctica, considero que se encuentra entre un 8 y un 9, porque aunque las cosas se pueden haber hecho mejor, partiamos de una base desde la cual no conociamos nada de esto, y considero que hemos realizado una buena ejecución para haber empezado a ciegas.
 
 `Joel Bautista-Cerro Núñez`
 
