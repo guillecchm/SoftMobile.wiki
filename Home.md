@@ -3,4 +3,4 @@ En esta wiki se encontrará como ha ido evolucionando el proyecto, desde la iter
 
 Por otro lado, cabe destacar que cada una de las iteraciones del proyecto se tratarán de forma independiente en páginas independientes, para tenerlo todo mejor organizado.
 
-A modo de conclusión, lo que se pretende reflejar es el esfuerzo en la realización del proyecto.
+Finalmente, se incluye una página de autoevaluación y experiencia en el que se expresa el punto de vista de cada uno de los integrantes del equipo de trabajo y como ven el resultado de nuestro proyecto.
