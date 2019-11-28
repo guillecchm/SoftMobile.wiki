@@ -1,7 +1,7 @@
 # Disclaimer
 En este apartado se encontrarán los artefactos software generados en la iteración 3. No se explica el contenido de los diagramas, puesto que se incluyen enlaces a lo largo de la misma entrada donde se podrá ver de forma detallada el contenido, pero si que se explican las diferentes soluciones planteadas en cada fase por el equipo de trabajo. También se añade el documento de gestión que justifica la realización de cada artefacto, así como el cómputo de horas que describe el tiempo real empleado para el cálculo de los costes reales. Finalmente, al final de esta entrada se incluye tanto el archivo vpp del proyecto como la documentación generada por el propio Visual Paradigm.
 
-En esta iteración se ha considerado que no era necesario la generación de un archivo vpp para cada disciplina. En su lugar, en esta iteracion y las siguiente, se creara un único proyecto con con todos los diagramas correctamente nombrados de acuerdo a los documentos de gestión de procesos. De esta forma se permite referenciar correctamente los elementos de diferentes diagramas.
+En esta iteración se ha considerado que no era necesario la generación de un archivo vpp para cada disciplina dentro de cada iteración. En su lugar, para esta iteracion y las siguiente, se trabajará con un único proyecto con todos los diagramas correctamente nombrados de acuerdo a los documentos de gestión de procesos. De esta forma, aparte de facilitar el desarrollo del proyecto puesto que no tenemos que estar atentos a múltiples proyectos en Visual, se puede apreciar el crecimiento (iterativo e incremental) del proyecto software.
 
 # Requisitos
 `Joel Bautista-Cerro Núñez`
