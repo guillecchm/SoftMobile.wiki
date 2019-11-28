@@ -25,7 +25,7 @@ La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. E
 
 El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
 
-El cómputo de horas para la fase de análisis ha sido de 3 horas.
+El cómputo de horas para la fase de análisis ha sido de 6 horas.
 
 # Diseño
 `Antonio Felipe Rojo`
