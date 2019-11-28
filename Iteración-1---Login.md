@@ -25,9 +25,6 @@ El cómputo de horas para la fase de requisitos ha sido de 1,5h.
 La fase de análisis comenzó y finalizó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Por ahora los clientes no se almacenan en el sistema. Por lo tanto, los datos de los mismos (DNI y nombre) se almacenarán en una Reserva.
 
-
-El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
-
 El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
 
 # Diseño
@@ -38,16 +35,15 @@ La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. E
 * Como esta iteración (y todas las demás) se construyen sobre la iteración anterior, este diagrama crece conforme se suceden las iteraciones, y no se disponen en diagramas independientes. La razón se debe a que se utilizan los mismos paquetes.
 * Cuando se realiza el login, la consulta sobre la base de datos devolverá un entero. Este entero representa el tipo de usuario, y de esta forma se sabe como lanzar la interfaz de usuario correspondiente. El usuario no existente se representará como otro número entero.
 
-El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace:
-
 El cómputo de horas para la fase de diseño ha sido de 5 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó el día 05/11/2019 y finalizó el día 06/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
-
-El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace:
+La fase de implementación comenzó el día 05/11/2019 y finalizó el día 06/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Las acciones llevadas a cabo son las siguientes:
+* Se ha creado el esqueleto del proyecto. Se ha decidido que el código se va a incluir en un proyecto multimódulo de Maven.
+* Se ha decidido que se va a utilizar el código fuente generado por el visual paradigm como base, aprovechando de esta forma los diagramas de diseño.
+* Hemos comprendido de forma parcial el funcionamiento de GitHub. Se ha decidido crear una rama por cada una de las iteraciones del proyecto a lo largo del desarrollo del mismo, con el objetivo de evitar cambios indeseados sobre la rama master.
 
 El cómputo de horas para la fase de implementación ha sido de 10 horas.
 
@@ -57,6 +53,10 @@ El cómputo de horas para la fase de implementación ha sido de 10 horas.
 La fase de testing se realizará con el producto plenamente integrado, a partir del día 28/11/2019.
 
 # Documento y documentación Visual Paradigm
-Enlace al archivo vpp:
+Requisitos - Enlace al archivo vpp: https://drive.google.com/file/d/1Y5UsBRgJGh94C0X8OcW7kA4oBn_S6SDl/view?usp=sharing
 
-Enlace a la documentación generada por el Visual Paradigm:
+Análisis - Enlace al archivo vpp: https://drive.google.com/file/d/16-lRtEqd0pJuX8hRg5znfMmm5kBVNB9W/view?usp=sharing
+
+Diseño - Enlace al archivo vpp: https://drive.google.com/file/d/1Bt5kcLlMAXDJwpFh4ouOUTiKQy7vNNiv/view?usp=sharing
+
+Enlace a la documentación generada por el Visual Paradigm (considerando el vpp de diseño): https://drive.google.com/file/d/1Ii6SRAfv_3fRmpYXD3HOHLAgyNOXJCx7/view?usp=sharing
