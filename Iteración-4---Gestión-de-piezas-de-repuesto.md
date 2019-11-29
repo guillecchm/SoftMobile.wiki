@@ -4,6 +4,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 # Mejoras con respecto a la iteración anterior
 * Se ha elaborado un documento de gestión de la implementación, con el objetivo de mantener una uniformidad en los códigos que se generan a lo largo del proceso de desarrollo y evitar confrontamientos. El documento puede consultarse en el apartado implementación de esta entrada.
 * Se ha actualizado el documento de gestión de análisis a la v2.1, ya que en los diagramas de comunicación no se contemplaban el tipo de mensajes intercambiados entre entidades. Además, se han corregido ciertos errores de procedimiento que podrán apreciarse más específicamente en el documento. Tanto el documento como su aplicación se encuentra en el apartado análisis de esta entrada.
+* Se ha actualizado el documento de gestión de diseño a la v1.1, en el que se establecen diversos aspectos como por ejemplo como se deben establecer los constructores, getters y setters, además de mejorar los ejemplos que se muestran para evitar disconformidades y dudas supérfluas. Tanto el documento como la aplicación del mismo pueden encontrarse en el apartado de diseño de esta entrada.
 * El equipo de desarrollo ha decidido empezar a aplicar conceptos de gestión de configuración, con el objetivo de facilitar la integridad de los diferentes elementos de configuración. Puede apreciarse en los commits de la iteración 4, donde en el mensaje además se especifica la versión del producto software, y en el propio proyecto Maven, donde ahora también se especifica la versión de cada uno de los módulos y la versión del proyecto en general.
 
 # Requisitos
@@ -43,7 +44,7 @@ La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya
 * La interfaz IU_Mecanicos almacenará como atributos el mecánico que está operando y trabajando en un box determinado. La justificación reside en poder mantener una traza de todas las operaciones realizadas por el mecánico en todo momento.
 * Solamente se incluye un diagrama de secuencia para el caso de uso 8, en el que los mecánicos modifican el estado de un box. La justificación reside en que la única diferencia entre el caso normal y alternativo (que no se alcanzaría a modificar el estado del box) es el valor devuelto por la base de datos, y como tal no tiene sentido tener dos diagramas iguales. El nombrado de este diagrama será igual que los demás quitando el campo si indica si es normal y alternativo, además del nombre. Esta decisión ha conllevado a la actualización del documento del proceso de diseño
 
-El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/144mPRLd2xkO03B773EikU1-tpJM7DIo9/view?usp=sharing
+El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
 El cómputo de horas para la fase de diseño ha sido de 10 horas.
 
