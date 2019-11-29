@@ -23,18 +23,18 @@ El cómputo de horas para la fase de requisitos ha sido de 2h.
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó y finalizó el día 04/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó y finalizó el día 06/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Se ha decidido no incluir una entidad cliente por ahora. Se entiende que el registro de un cliente se realiza guardando nombre y DNI sobre la entrada de la reserva, y no guardaremos información sobre el mismo en la base de datos de la organización.
 * En los diagramas de comunicación del cdu3 se ha decidido que la clase GestorReservas se comunique con las clases GestorMecanicos y GestorBoxes, con el objetivo futuro de tener el código más ordenado y que cada gestor se encargue de operar con las entidades correspondientes.
 
 El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K_DYIzcw15LO3oeQdBj-QlKScvQFIJGz/view?usp=sharing
 
-El cómputo de horas para la fase de análisis ha sido de 3,5 horas.
+El cómputo de horas para la fase de análisis ha sido de 4 horas.
 
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Como esta iteración (y todas las demás) se construyen sobre la iteración anterior, este diagrama crece conforme se suceden las iteraciones, y no se disponen en diagramas independientes. La razón se debe a que se utilizan los mismos paquetes.
 * Se ha decidido no incluir por ahora una clase que almacene información acerca de los clientes. La información de los mismos se almacena en las reservas que realiza el jefe de taller. La información almacenada es el nombre y el DNI.
 * En el diseño dinámico, cuando no se puede realizar una operación sobre la base de datos centralizada, se lanza una excepción que es tratada por la clase interfaz, y por lo tanto no se generan mensajes de respuesta desde el agente hacia la interfaz.
@@ -45,9 +45,9 @@ El cómputo de horas para la fase de diseño ha sido de 5 horas.
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de análisis comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+La fase de implementación comenzó y finalizó el día 15/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
 
-El cómputo de horas para la fase de implementación ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 1,5 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
