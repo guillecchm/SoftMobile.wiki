@@ -27,7 +27,7 @@ El cómputo de horas para la fase de requisitos ha sido de 7h.
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó el día 05/11/2019 y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó el día 08/11/2019 y finalizó el día 09/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * El mecánico cuenta con una única interfaz a la hora de realizar sus operaciones. La justificación de esta decisión reside en mantener al mecánico lo menos ocupado posible buscando elementos en su dispositivo, para que pueda centrarse más en su trabajo real.
 
@@ -38,7 +38,7 @@ El cómputo de horas para la fase de análisis ha sido de 5 horas.
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de análisis comenzó y finalizó el día 13/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Con motivos de haber modificado el documento de diseño e implementación, y a modo de evitar que los diagramas de diseño tengan un diseño considerable, se ha decidido que el constructor de todas las clases no incluyan los parámetros sobre el diagrama.
 * La interfaz IU_Mecanicos almacenará como atributos el mecánico que está operando y trabajando en un box determinado. La justificación reside en poder mantener una traza de todas las operaciones realizadas por el mecánico en todo momento.
@@ -46,17 +46,17 @@ La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya
 
 El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
-El cómputo de horas para la fase de diseño ha sido de 10 horas.
+El cómputo de horas para la fase de diseño ha sido de 8 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. A diferencia de las iteraciones anteriores, tras la redacción del documento de gestión de configuración, se han tomado las siguientes decisiones sobre la implementación y el control de las versiones:
+La fase de implementación comenzó y finalizó el día 24/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. A diferencia de las iteraciones anteriores, tras la redacción del documento de gestión de configuración, se han tomado las siguientes decisiones sobre la implementación y el control de las versiones:
 * No se llevaba un control de las versiones de los módulos en Maven hasta esta iteración. Hemos comprendido la importancia de ello, y como se trata de un error de poco alcance para este proyecto se ha corregido en esta iteración.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K8thU19PTPz0SwN-fKegjnLxpGQgsEAi/view?usp=sharing
 
-El cómputo de horas para la fase de implementación ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 6 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
