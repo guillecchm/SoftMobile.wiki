@@ -9,7 +9,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
-La fase de requisitos comenzó y finalizó el día 04/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1TK3kiVn-q6rzeWXf2aSfGO48W1Qtp_kg/view?usp=sharing
+La fase de requisitos comenzó y finalizó el día 04/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1PTQ4lgqPuksjn3rcb3CgZA8DCZvJE2Uc/view?usp=sharing
 
 Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el diagrama de casos de uso. Las decisiones tomadas son las siguientes:
 * Cuando se pide una pieza, el mozo de almacén lo puede hacer de manera independiente de la lista de piezas generadas por el sistema que te indica las piezas a pedir porque se encuentran debajo del umbral de calidad. Es decir, comienza con una lista vacía. Si quiere hacer el pedido conforme a las piezas previstas por el sistema, generará primero la lista y sobre esta lista añadirá si así lo requiere más piezas necesarias que no estén contempladas.
