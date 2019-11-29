@@ -24,7 +24,7 @@ El cómputo de horas para la fase de requisitos ha sido de 4h.
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó el día 04/11/2019  y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * El mozo de almacén selecciona las operaciones desde la interfaz de MozoAlmacen. Esta interfaz contiene dos botones que le permitirá satisfacer los requisitos funcionales con los que está relacionados.
 * El botón PedirPiezas te lanza la interfaz PedirPiezas, la cual como indica su nombre te permitirá crear pedidos. Pero también puede ser utilizada por el usuario para comprobar que piezas están por debajo de un determinado umbral antes de pedirlas, ya que se puede salir de la interfaz sin realizar ningún pedido.
 
@@ -35,7 +35,7 @@ El cómputo de horas para la fase de análisis ha sido de 5 horas.
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de análisis comenzó y finalizó el día 11/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 * Se ha añadido el método abrirVentanaMozoAlmacen() en la interfaz del Login puesto que no estaba contemplado en la iteración anterior, así como la dependencia entre la clase JefeTaller y GestorBoxes. Esta información también aparece representada en la v1.1 del diagrama de clases de análisis estático del proyecto en la iteración 2.
 * En dominio, a partir de la clase pedido se instancia un objeto pedido que incluye el id, precio total del pedido y un array de PedidoPieza. Cada PedidoPieza almacenará el id de la pieza y el número de piezas solicitadas.
 * El id_pieza de la clase PedidoPieza es el mismo que el id de Piezas. Piezas almacena la información técnica de cada una de las piezas, además del precio y el stock de las mismas en almacén.
@@ -43,14 +43,14 @@ La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya
 
 El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/144mPRLd2xkO03B773EikU1-tpJM7DIo9/view?usp=sharing
 
-El cómputo de horas para la fase de diseño ha sido de 7 horas.
+El cómputo de horas para la fase de diseño ha sido de 5 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de análisis comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+La fase de análisis comenzó y finalizó el día 17/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
 
-El cómputo de horas para la fase de implementación ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 1,5 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
