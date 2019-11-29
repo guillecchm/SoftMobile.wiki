@@ -23,7 +23,7 @@ La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. E
 * Se ha considerado que el jefe de taller cuente con una interfaz nueva desde la cual va a solicitar y obtener las estadísticas de los diferentes aspectos del sistema.
 * Se ha incluido un gestor estadísticas que será quien se encargue de controlar todas las operaciones para obtener todos los datos, el cálculo de las medias y devolver dichos valores a la interfaz.
 
-El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
+El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1IM0NJjURQQ0s5gvWuE28xVIstps3fAlk/view?usp=sharing
 
 El cómputo de horas para la fase de análisis ha sido de 6 horas.
 
