@@ -21,7 +21,7 @@ Por último con respecto al trabajo realizado por el grupo de prácticas, consid
 
 `Lucía Calzado Piedrabuena`
 
-Comenzaré esta autoevaluación dando las gracias al equipo, en especial a Guillermo y a Joel por trabajar tardes enteras juntos y ayudarnos a todos a seguir adelante. Sin embargo, Julio Alberto y Antonio no se han quedado atrás en ningún momento: han tenido muy buenas ideas y han aportado muchísimo al proyecto, trabajando siempre en equipo. 
+Comenzaré esta autoevaluación dando las gracias al equipo, en especial a Guillermo y a Joel por trabajar tardes enteras juntos y ayudarnos a todos a seguir adelante. Sin embargo, Julio Alberto y Antonio no se han quedado atrás en ningún momento: han tenido muy buenas ideas y han aportado muchísimo al proyecto, trabajando siempre en equipo. Yo, por mi parte, les he ayudado en todo lo que he podido dentro de la pobre disponibilidad de tiempo que tengo, ya fuera tomando decisiones, explicándoles algún concepto tomando como ejemplo mi experiencia del año pasado, escribiendo documentación o sentándome a trabajar con ellos al volver del trabajo.
 
 Creo que, en general, todos hemos trabajado tanto en clase (en mi caso, incluso cuando me quedaba parada en la oficina, me ponía a escribir documentación) como en casa durante incontables horas. Hemos visto cómo ha crecido el proyecto, y cómo han evolucionado nuestros conocimientos con él. Es un proyecto enorme que requiere tiempo y paciencia, del que se aprenden una gran cantidad de conceptos y aplicaciones de la vida real.
 
