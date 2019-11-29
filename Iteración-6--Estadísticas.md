@@ -57,6 +57,6 @@ El cómputo de horas para la fase de implementación ha sido de 15 horas.
 La fase de testing se realizará con el producto plenamente integrado, a partir del día 28/11/2019.
 
 # Documento y documentación Visual Paradigm
-Enlace al archivo vpp: https://drive.google.com/file/d/1aHqaoPlYSNJO2VjpV-J9awG9fg2A8oNN/view?usp=sharing
+Enlace al archivo vpp: https://drive.google.com/file/d/1I1MBPE3VzXHNhE9lq1CDVxPo-ozDkKk9/view?usp=sharing
 
-Enlace a la documentación generada por el Visual Paradigm: https://drive.google.com/file/d/1Ee-aGON2wNrHxKFse-A1701L5dA5BJGr/view?usp=sharing
+Enlace a la documentación generada por el Visual Paradigm: https://drive.google.com/file/d/1Kj4Xt05aZZr0VdxkTKljzM-8LW3lRdp2/view?usp=sharing
