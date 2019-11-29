@@ -22,7 +22,7 @@ El cómputo de horas para la fase de requisitos ha sido de 5h.
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó y finalizó el día 16/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Con respecto a la iteración anterior, en la que se propuso que el mecánico tuviera una sola interfaz, el equipo de desarrollo ha decidido introducir una nueva ventana denominada IU_Pago, la cual es una ventana emergente que muestra información acerca de la factura del cliente cuando el mecánico solicita la generación de esta. Esta ventana es la que procesará la comunicación entre el sistema y mecánico en el contexto de los pagos.
 * Se ha reutilizado el diagrama de clases de análisis del caso de uso que permite cambiar el estado del box, puesto que es idéntico.
@@ -35,7 +35,7 @@ El cómputo de horas para la fase de análisis ha sido de 3 horas.
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de análisis comenzó y finalizó el día 22/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Se ha modificado la interfaz IU_Mecánico, según la cual ahora también almacena las piezas utilizadas durante la reparación, con el objetivo de facilitar la generación de la factura, además del método que permite que la nueva interfaz IU_Pago aparezca en pantalla.
 * En los diagramas de secuencia, cuando se produce un error, se ha decidido que se produzca una excepción que será tratada por las clases de nivel superior, por lo tanto, cuando se produce el error el diagrama de secuencia no sigue con la traza de ejecución normal. Este nuevo elemento se ha decidido incluir en el documento de gestión de diseño.
@@ -43,16 +43,16 @@ La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya
 
 El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
-El cómputo de horas para la fase de diseño ha sido de 10 horas.
+El cómputo de horas para la fase de diseño ha sido de 4 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+La fase de implementación comenzó el día 25/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K8thU19PTPz0SwN-fKegjnLxpGQgsEAi/view?usp=sharing
 
-El cómputo de horas para la fase de implementación ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 1 hora.
 
 # Testing
 `Lucía Calzado Piedrabuena`
