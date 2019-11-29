@@ -8,7 +8,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
-La fase de requisitos comenzó y finalizó el día 09/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1PTQ4lgqPuksjn3rcb3CgZA8DCZvJE2Uc/view?usp=sharing
+La fase de requisitos comenzó y finalizó el día 27/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1PTQ4lgqPuksjn3rcb3CgZA8DCZvJE2Uc/view?usp=sharing
 
 Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el diagrama de casos de uso. Las decisiones tomadas son las siguientes:
 
@@ -17,43 +17,43 @@ Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el di
 
 El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: https://drive.google.com/file/d/1Ans0neuYcf0xU1-bGv7gYRJhOqXqnZjF/view?usp=sharing
 
-El cómputo de horas para la fase de requisitos ha sido de 6h.
+El cómputo de horas para la fase de requisitos ha sido de 5h.
 
 # Análisis
 `Guillermo Carmelo Chacón Millán`
 
-La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó  y finalizó el día 27/11/2019. Esta fase se apoya sobre la fase de requisitos del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Se ha considerado que el jefe de taller cuente con una interfaz nueva desde la cual va a solicitar y obtener las estadísticas de los diferentes aspectos del sistema.
 * Se ha incluido un gestor estadísticas que será quien se encargue de controlar todas las operaciones para obtener todos los datos, el cálculo de las medias y devolver dichos valores a la interfaz.
 
 El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1IM0NJjURQQ0s5gvWuE28xVIstps3fAlk/view?usp=sharing
 
-El cómputo de horas para la fase de análisis ha sido de 6 horas.
+El cómputo de horas para la fase de análisis ha sido de 2 horas.
 
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de diseño comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó el día 27/11/2019 y finalizó el día 28/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Se ha modificado la interfaz IU_JefeTaller, contando con un nuevo método que permite abrir la interfaz de IU_Estadisticas mencionada anteriormente.
 * GestorEstadisticas contendrá todos los métodos necesarios para obtener las medias. Esta clase se comunica directamente con el agente de la base de datos.
 
 El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
-El cómputo de horas para la fase de diseño ha sido de 8 horas.
+El cómputo de horas para la fase de diseño ha sido de 1,5 horas.
 
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+La fase de implementación comenzó y finalizó el día 28/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
 
 * Se han realizado diversas modificaciones en las clases para corregir errores del programa.
 * Se ha conseguido gestionar las dependencias entre diferentes módulos con Maven, comprendiendo la potencia de esta funcionalidad que te ofrece la herramienta.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1NDojj11s4hX1sIrG-N4_4BLlRtqtvAM3/view?usp=sharing
 
-El cómputo de horas para la fase de implementación ha sido de 15 horas.
+El cómputo de horas para la fase de implementación ha sido de 3 horas.
 
 # Testing
 `Lucía Calzado Piedrabuena`
