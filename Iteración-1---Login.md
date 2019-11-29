@@ -48,7 +48,7 @@ La fase de implementación comenzó el día 05/11/2019 y finalizó el día 06/11
 * Se ha decidido que se va a utilizar el código fuente generado por el visual paradigm como base, aprovechando de esta forma los diagramas de diseño.
 * Hemos comprendido de forma parcial el funcionamiento de GitHub. Se ha decidido crear una rama por cada una de las iteraciones del proyecto a lo largo del desarrollo del mismo, con el objetivo de evitar cambios indeseados sobre la rama master.
 
-El cómputo de horas para la fase de implementación ha sido de 10 horas.
+El cómputo de horas para la fase de implementación ha sido de 1 hora.
 
 # Testing
 `Lucía Calzado Piedrabuena`
