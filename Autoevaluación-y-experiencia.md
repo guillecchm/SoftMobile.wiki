@@ -38,3 +38,9 @@ En lo referente a la realización del proyecto, estoy muy contento con mis compa
 
 
 `Antonio Felipe Rojo`
+
+Empezaré felicitando a todo el grupo por el trabajo realizado en esta practica y también, como ya han mencionado otros compañeros, al gran trabajo de Guillermo en todas y cada una de las iteraciones y en el uso de Github y Maven. También señalar que considero que mi nota debe ser algo inferior ya que por por falta de tiempo y/o incompatibilidad de horario con mis compañeros he dedicado menos tiempo, y vería injusto tener la misma nota.
+
+En lo referido a la practica, para mí todo comenzó de forma abrumadora (más por parte del no saber y el desconocimiento, que por la utilidad en sí), muchas cosas que considerar, muchos documentos que realizar, etc. Pero una vez avanzas con la practica y está de forma mas completa, empiezas a "cerrar el circulo" y todo se ve de forma más clara, sencilla y comprendes la utilidad y necesidad de todos esos documentos que has creado. No considero ni muchos menos que nuestro trabajo sea perfecto, seguro que contiene muchos errores y que si tuviéramos que empezar la practica ahora todo lo veríamos desde otro enfoque y se haría de otra forma, pero en lineas generales creo que se ha realizado un buen trabajo.
+
+En conclusión, la realización de estas practicas me han resultado muy útiles para comprobar de forma aproximada cual es la forma de trabajar en una empresa y saber, de cara al futuro, con que te puedes encontrar.
