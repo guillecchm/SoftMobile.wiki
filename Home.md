@@ -7,5 +7,4 @@ Finalmente, se incluye una página de autoevaluación y experiencia en el que se
 
 # Otras consideraciones
 * Una vez finalizado el trabajo, hemos visto necesario realizar un calculo sobre el coste real del proyecto. Para ello usaríamos la imputación de horas para cada una de las disciplinas y en cada una de las iteraciones. No obstante, debido a que este trabajo consiste en la simulación de un proyecto, no tenemos datos de las horas invertidas en testing y las horas en implementación están muy lejos de las que se necesitarían en un proyecto real.Por este motivo la comparativa con el coste estimado carecería de sentido.
-* Se ha aplicado el documento de gestión de configuración de la organizacion: https://drive.google.com/file/d/1NKkzBbZNQnSDyvfNaG_j6ubpHiJqFwQM/view?usp=sharing
-a nuestro proyecto. El resultado es el siguiente: https://drive.google.com/file/d/1TB0uSIoESHeuPS7SwSvhmKVjyju9E3Uv/view?usp=sharing.
+* Se ha añadido una página en la que se incluyen los documentos de gestión de configuración de la organización y la aplicación de dicho proceso a nuestro proyecto.
