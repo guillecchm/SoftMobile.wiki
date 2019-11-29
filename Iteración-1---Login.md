@@ -43,7 +43,7 @@ El cómputo de horas para la fase de diseño ha sido de 5 horas.
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó el día 11/11/2019 y finalizó el día 12/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Las acciones llevadas a cabo son las siguientes:
+La fase de implementación comenzó el día 09/11/2019 y finalizó el día 10/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Las acciones llevadas a cabo son las siguientes:
 * Se ha creado el esqueleto del proyecto. Se ha decidido que el código se va a incluir en un proyecto multimódulo de Maven.
 * Se ha decidido que se va a utilizar el código fuente generado por el visual paradigm como base, aprovechando de esta forma los diagramas de diseño.
 * Hemos comprendido de forma parcial el funcionamiento de GitHub. Se ha decidido crear una rama por cada una de las iteraciones del proyecto a lo largo del desarrollo del mismo, con el objetivo de evitar cambios indeseados sobre la rama master.
