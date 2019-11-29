@@ -45,7 +45,7 @@ El cómputo de horas para la fase de diseño ha sido de 5 horas.
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de implementación comenzó y finalizó el día 15/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
+La fase de implementación comenzó y finalizó el día 13/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. Sobre este apartado pocas decisiones de equipo se pueden tomar, ya que el esqueleto lo genera automáticamente el Visual Paradigm y los detalles se encuentran en el código del repositorio.
 
 El cómputo de horas para la fase de implementación ha sido de 1,5 horas.
 
