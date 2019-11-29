@@ -3,7 +3,8 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 
 # Mejoras con respecto a la iteración anterior
 * Se ha actualizado el documento de gestión de la implementación a la v1.1, ya que no reflejaba el funcionamiento real de la organización, y se ha optado por eliminar ciertos apartados que no se irían a aplicar realmente. El documento puede encontrarse en el apartado de implementación de esta entrada.
-* 
+* El equipo de desarrollo ha comprendido la importancia de gestionar las dependencias entre módulos en Maven, para poder realizar los imports de forma correcta. Se han eliminado además clases residuales que se incorporaban con la inicialización del proyecto multimódulo. Los resultados de ello pueden apreciarse en el código fuente y el pom de cada módulo en el producto mínimo viable, que se relaciona con la v1.5 del repositorio.
+
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
