@@ -38,7 +38,7 @@ La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya
 * En los diagramas de secuencia, cuando se produce un error, se ha decidido que se produzca una excepción que será tratada por las clases de nivel superior, por lo tanto, cuando se produce el error el diagrama de secuencia no sigue con la traza de ejecución normal. Este nuevo elemento se ha decidido incluir en el documento de gestión de diseño.
 * Se ha reutilizado los diagramas de secuencia del caso de uso "cambiar estado box" puesto que son idénticos.
 
-El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/144mPRLd2xkO03B773EikU1-tpJM7DIo9/view?usp=sharing
+El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
 El cómputo de horas para la fase de diseño ha sido de 10 horas.
 
