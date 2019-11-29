@@ -1,6 +1,9 @@
 # Disclaimer
 En este apartado se encontrarán los artefactos software generados en la iteración 5. No se explica el contenido de los diagramas, puesto que se incluyen enlaces a lo largo de la misma entrada donde se podrá ver de forma detallada el contenido, pero si que se explican las diferentes soluciones planteadas en cada fase por el equipo de trabajo. También se añade el documento de gestión que justifica la realización de cada artefacto, así como el cómputo de horas que describe el tiempo real empleado para el cálculo de los costes reales. Finalmente, al final de esta entrada se incluye tanto el archivo vpp del proyecto como la documentación generada por el propio Visual Paradigm.
 
+# Mejoras con respecto a la iteración anterior
+* Se ha sacado una nueva versión del documento de gestión de análisis, en el que simplemente se especifica el punto de partida de la disciplina de análisis. No tiene impacto sobre lo realizado anteriormente, porque lo hemos seguido de forma natural, pero no se encontraba especificado.
+
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
@@ -25,7 +28,7 @@ La fase de diseño comenzó el día 04/11/2019 y finalizó el día 05/11/2019. E
 * Se ha reutilizado el diagrama de clases de análisis del caso de uso que permite cambiar el estado del box, puesto que es idéntico.
 
 
-El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1c2Xbohj-i2yiaQ4vQOCgJ8KmFwtgy-NS/view?usp=sharing
+El documento en el que nos hemos basado para realizar el análisis se encuentra en el siguiente enlace: https://drive.google.com/file/d/1IM0NJjURQQ0s5gvWuE28xVIstps3fAlk/view?usp=sharing
 
 El cómputo de horas para la fase de análisis ha sido de 3 horas.
 
