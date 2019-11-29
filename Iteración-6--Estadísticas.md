@@ -30,12 +30,12 @@ El cómputo de horas para la fase de análisis ha sido de 6 horas.
 # Diseño
 `Antonio Felipe Rojo`
 
-La fase de análisis comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
+La fase de diseño comenzó y finalizó el día 05/11/2019. Esta fase se apoya sobre la fase de análisis del apartado anterior, y las decisiones tomadas por el equipo son las siguientes:
 
 * Se ha modificado la interfaz IU_JefeTaller, contando con un nuevo método que permite abrir la interfaz de IU_Estadisticas mencionada anteriormente.
 * GestorEstadisticas contendrá todos los métodos necesarios para obtener las medias. Esta clase se comunica directamente con el agente de la base de datos.
 
-https://drive.google.com/file/d/144mPRLd2xkO03B773EikU1-tpJM7DIo9/view?usp=sharing
+El documento en el que nos hemos basado para realizar el diseño se encuentra en el siguiente enlace: https://drive.google.com/file/d/1BPK85f8EnkSM_kplf66195WLaejSNpRE/view?usp=sharing
 
 El cómputo de horas para la fase de diseño ha sido de 8 horas.
 
