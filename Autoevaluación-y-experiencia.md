@@ -1,4 +1,6 @@
 # Disclaimer
+En esta página de la wiki se incluye la experiencia de cada uno de los miembros del grupo con respecto al proyecto, incluyendo una valoración del trabajo de prácticas.
+
 `Guillermo Carmelo Chacón Millán - Coordinador`
 
 En lo que se refiere a la práctica, me ha resultado muy enriquecedor conocer de forma aproximada el funcionamiento de una "buena" empresa de desarrollo de software, además de ir cerrando conocimientos con conceptos que ya estudiamos en otras asignaturas de ingeniería del software, que por si solos no les veía demasiado sentido. De hecho, les veía tan poco sentido que personalmente era una profesión que no consideraba ni remotamente en mi futuro profesional, y tras ejecutar los conocimientos aprendidos me ha parecido incluso divertido, a pesar de que resulte agotador.
