@@ -4,7 +4,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 # Mejoras con respecto a la iteración anterior
 * Se ha incluido el diagrama general de casos de uso al proyecto, con el objetivo de que los ingenieros de requisitos tengan una perspectiva global del sistema y solventar algunas dudas que puedan surgir al respecto.
 * Se ha desarrollado un documento de gestión de diseño, con el objetivo de mejorar los resultados de diseño con respecto a las iteraciones anteriores y que el equipo tenga una referencia común. Este documento como la aplicación del mismo se puede apreciar en el apartado de diseño de esta entrada.
-* Se ha actualizado el documento de gestión de análisis a la v2.0, en el que se amplia dicho documento para abarcar la realización de los diagramas de comunicación, que a pesar de que antes también se realizaba, no contar con ese marco de desarrollo común derivo en distintos problemas de comunicación dentro del equipo. Este documento como la aplicación del mismo se puede apreciar en el apartado de análisis de esta entrada.
+* Se ha actualizado el documento de gestión de análisis a la v2.0, en el que se amplia dicho documento para abarcar la realización de los diagramas de comunicación, que a pesar de que antes también se realizaba, no contar con ese marco de desarrollo común derivó en distintos problemas de comunicación dentro del equipo. Este documento como la aplicación del mismo se puede apreciar en el apartado de análisis de esta entrada.
 
 # Requisitos
 `Joel Bautista-Cerro Núñez`
