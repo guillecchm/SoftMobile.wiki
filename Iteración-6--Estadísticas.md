@@ -8,7 +8,7 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 # Requisitos
 `Joel Bautista-Cerro Núñez`
 
-La fase de requisitos comenzó y finalizó el día 04/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1PTQ4lgqPuksjn3rcb3CgZA8DCZvJE2Uc/view?usp=sharing
+La fase de requisitos comenzó y finalizó el día 09/11/2019. Con el objetivo de especificar los actores, requisitos funcionales y requisitos no funcionales, se elaboró un documento de especificación de requisitos que resume brevemente dichos aspectos, y que se puede encontrar en el siguiente enlace: https://drive.google.com/file/d/1PTQ4lgqPuksjn3rcb3CgZA8DCZvJE2Uc/view?usp=sharing
 
 Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el diagrama de casos de uso. Las decisiones tomadas son las siguientes:
 
@@ -17,7 +17,7 @@ Los diagramas que se elaboran en esta fase son el diagrama de requisitos y el di
 
 El documento en el que nos hemos basado para realizar los requisitos se encuentra en el siguiente enlace: https://drive.google.com/file/d/1Ans0neuYcf0xU1-bGv7gYRJhOqXqnZjF/view?usp=sharing
 
-El cómputo de horas para la fase de requisitos ha sido de 5h.
+El cómputo de horas para la fase de requisitos ha sido de 6h.
 
 # Análisis
 `Guillermo Carmelo Chacón Millán`
