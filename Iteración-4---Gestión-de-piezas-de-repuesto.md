@@ -3,7 +3,8 @@ En este apartado se encontrarán los artefactos software generados en la iteraci
 
 # Mejoras con respecto a la iteración anterior
 * Se ha elaborado un documento de gestión de la implementación, con el objetivo de mantener una uniformidad en los códigos que se generan a lo largo del proceso de desarrollo y evitar confrontamientos. El documento puede consultarse en el apartado implementación de esta entrada.
-* 
+* Se ha actualizado el documento de gestión de análisis a la v2.1, ya que en los diagramas de comunicación no se contemplaban el tipo de mensajes intercambiados entre entidades. Además, se han corregido ciertos errores de procedimiento que podrán apreciarse más específicamente en el documento. Tanto el documento como su aplicación se encuentra en el apartado análisis de esta entrada.
+* El equipo de desarrollo ha decidido empezar a aplicar conceptos de gestión de configuración, con el objetivo de facilitar la integridad de los diferentes elementos de configuración. Puede apreciarse en los commits de la iteración 4, donde en el mensaje además se especifica la versión del producto software, y en el propio proyecto Maven, donde ahora también se especifica la versión de cada uno de los módulos y la versión del proyecto en general.
 
 # Requisitos
 `Joel Bautista-Cerro Núñez`
@@ -49,7 +50,7 @@ El cómputo de horas para la fase de diseño ha sido de 10 horas.
 # Implementación
 `Julio Alberto Burgos Roma`
 
-La fase de análisis comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. A diferencia de las iteraciones anteriores, tras la redacción del documento de gestión de configuración, se han tomado las siguientes decisiones sobre la implementación y el control de las versiones:
+La fase de implementación comenzó el día 06/11/2019 y finalizó el día 07/11/2019. Esta fase se apoya sobre la fase de diseño del apartado anterior. A diferencia de las iteraciones anteriores, tras la redacción del documento de gestión de configuración, se han tomado las siguientes decisiones sobre la implementación y el control de las versiones:
 * No se llevaba un control de las versiones de los módulos en Maven hasta esta iteración. Hemos comprendido la importancia de ello, y como se trata de un error de poco alcance para este proyecto se ha corregido en esta iteración.
 
 El documento en el que nos hemos basado para realizar la implementación se encuentra en el siguiente enlace: https://drive.google.com/file/d/1K8thU19PTPz0SwN-fKegjnLxpGQgsEAi/view?usp=sharing
