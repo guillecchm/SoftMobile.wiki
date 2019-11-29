@@ -20,6 +20,8 @@ Por ultimo con respecto al trabajo realizado por el grupo de practica, considero
 `Lucía Calzado Piedrabuena`
 
 `Julio Alberto Burgos Roma`
+
+
 Con respecto a la práctica me ha parecido bastante útil, aunque al principio es un poco desconcertante por que no está muy claro que es lo que hay que hacer, y que es lo que se nos pide. Pero una vez que comprendes en que consiste, te permite entender como se trabaja realmente en una empresa y lo necesario que es la especificación de las distintas tareas que hay que realizar a la hora de desarrollar software mediante documentos que permita a los trabajadores realizar su trabajo de forma organizada y correcta.
 
 En lo referente a la realización del proyecto, estoy muy contento con mis compañeros y si tuviera que ponerle una nota considero que estaría cercano a un 9. También mencionar que considero que mi nota debe ser algo inferior ya que no he podido emplear en la práctica todo el tiempo que hubiera querido por diversos motivos, y por ultimo hacer una mención especial al trabajo de nuestro coordinador Guillermo que nos ha ayudado a la hora de la utilización de git y maven en eclipse facilitándonos mucho esta tarea.
